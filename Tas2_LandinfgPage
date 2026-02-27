@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Landing Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #2563eb;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        /* Main Section */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .section h2 {
+            color: #2563eb;
+            margin-bottom: 15px;
+        }
+
+        /* Columns */
+        .columns {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .box {
+            background-color: #eef2ff;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .columns {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Welcome to My Landing Page</h1>
+        <p>Simple • Creative • Beginner Friendly</p>
+    </header>
+
+    <!-- Content -->
+    <div class="container">
+
+        <div class="section">
+            <h2>About This Project</h2>
+            <p>
+                A landing page is an ideal web development project for beginners.
+                It requires basic knowledge of HTML and CSS. This project helps you
+                understand layouts, sections, and styling techniques.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>What You Will Learn</h2>
+            <div class="columns">
+                <div class="box">
+                    <h3>Layouts</h3>
+                    <p>Create columns and divide sections using CSS.</p>
+                </div>
+                <div class="box">
+                    <h3>Design</h3>
+                    <p>Work with colors, padding, and alignment.</p>
+                </div>
+                <div class="box">
+                    <h3>Creativity</h3>
+                    <p>Design a visually appealing and user-friendly page.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Why Landing Pages?</h2>
+            <p>
+                Landing pages allow you to apply HTML and CSS skills while focusing
+                on clean design and proper structure without overlapping elements.
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Landing Page Project | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
